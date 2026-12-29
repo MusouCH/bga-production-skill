@@ -1,0 +1,5 @@
+camera,second,x,y,z,aim_x,aim_y,aim_z,lens_mm,roll_deg
+Dolly,0,-1,-6,1.4,0,0.4,0,36,0
+Dolly,0.42,0,-5,0.5,0,0.4,0,40,3
+Reverse,0.487,4,-3,1,0,0.4,0,36,-4
+Reverse,0.917,3,-2,0.5,0,0.4,0,36,0

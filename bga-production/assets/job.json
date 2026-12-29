@@ -1,0 +1,20 @@
+{
+  "blend": "scene.blend",
+  "audio": "input.wav",
+  "timing": "timing",
+  "output": "work",
+  "width": 1920,
+  "height": 1080,
+  "preview_size": [
+    640,
+    360
+  ],
+  "samples": 8,
+  "denoise": true,
+  "threads": 0,
+  "burst": 8,
+  "crf": 17,
+  "preset": "fast",
+  "copy_aac": false,
+  "revision": 1
+}

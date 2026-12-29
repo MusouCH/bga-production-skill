@@ -1,0 +1,4 @@
+interface:
+  display_name: "BGA / Rhythm Game PV Production"
+  short_description: "Build beat-synced 3D music visuals and verify the cut"
+  default_prompt: "Use $bga-production to make a story-driven 3D rhythm-game PV from my uploaded audio, test the timing, and deliver the editable project."
